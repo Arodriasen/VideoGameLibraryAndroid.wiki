@@ -1,5 +1,3 @@
-# Primeros pasos
-
 ## 1. Instala la app
 
 Descarga el `.apk` de la [última release](https://github.com/Arodriasen/VideoGameLibraryAndroid/releases/latest) e instálalo desde el gestor de archivos del móvil. Al no venir de Google Play, Android te pedirá permiso para "instalar apps de origen desconocido" la primera vez — es normal, acéptalo solo para este archivo.
